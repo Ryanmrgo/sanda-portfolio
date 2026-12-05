@@ -1,0 +1,9 @@
+node_modules
+dist
+.vite
+
+# Local planning and source assets not used by the site
+/.azure/
+/Sanda Pyae Sone passport photo.jpg
+/portfolio favicon.jfif
+/public/images/ryan-profile.jpg
