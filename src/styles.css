@@ -178,16 +178,25 @@ button, a { font: inherit; }
 .credentials { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 4rem; padding-top: 2rem; border-top: 1px solid #f4f0e555; }
 .credential-column > .section-index { margin-bottom: 1.2rem; }
 .achievement-list { margin: 0; padding: 0; list-style: none; border-top: 1px solid #f4f0e555; }
-.achievement-list li { display: grid; grid-template-columns: 52px minmax(0, 1fr) 18px; gap: 0.7rem; align-items: start; padding: 1rem 0; border-bottom: 1px solid #f4f0e555; }
+.achievement-list li { display: grid; grid-template-columns: 52px 28px minmax(0, 1fr) 18px; gap: 0.7rem; align-items: start; padding: 1rem 0; border-bottom: 1px solid #f4f0e555; }
 .achievement-year { color: #f3b6a7; padding-top: 0.25rem; font-size: 0.58rem; }
 .achievement-list h3 { margin: 0; font-size: 0.9rem; font-weight: 500; }
 .achievement-list p { margin: 0.35rem 0 0; color: #f2c8bc; font-size: 0.75rem; line-height: 1.55; }
 .achievement-mark { padding-top: 0.1rem; color: #f3b6a7; font-size: 0.85rem; text-align: right; }
+.credential-logo { display: grid; width: 26px; height: 26px; place-items: center; border-radius: 50%; color: var(--orange); background: var(--paper); font-size: 0.65rem; font-weight: 700; line-height: 1; }
+.credential-logo--aws { color: #232f3e; font-size: 0.55rem; font-style: italic; }
+.credential-logo--google,
+.credential-logo--udacity { background: transparent; }
+.credential-logo--google img,
+.credential-logo--udacity img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.credential-logo--hackathon svg { width: 16px; height: 16px; }
 .certification-heading { margin-top: 3rem; }
 .skills-column { padding-left: 2rem; border-left: 1px solid #f4f0e555; }
 .skill-groups { border-top: 1px solid #f4f0e555; }
 .skill-group { display: grid; grid-template-columns: 122px minmax(0, 1fr); gap: 1rem; padding: 1rem 0; border-bottom: 1px solid #f4f0e555; }
-.skill-group h3 { margin: 0; font-size: 0.75rem; font-weight: 500; }
+.skill-group-heading { display: flex; min-width: 0; align-items: center; gap: 0.4rem; }
+.skill-group-heading h3 { margin: 0; font-size: 0.75rem; font-weight: 500; }
+.skill-group-icon { display: block; flex: 0 0 17px; width: 17px; height: 17px; color: #f3b6a7; }
 .skill-list { gap: 0.4rem 0.8rem; }
 .skill-list li { color: #f2c8bc; font-size: 0.69rem; }
 .skill-list li:not(:last-child)::after { content: "·"; padding-left: 0.8rem; color: #f3b6a7; }
@@ -263,7 +272,7 @@ button, a { font: inherit; }
   .education-grid { grid-template-columns: 1fr; gap: 0.75rem; }
   .education-card { padding: 1.2rem; }
   .credentials { grid-template-columns: 1fr; gap: 3.5rem; padding-top: 1.5rem; }
-  .skill-group { grid-template-columns: 105px 1fr; gap: 0.5rem; }
+  .skill-group { grid-template-columns: 125px minmax(0, 1fr); gap: 0.5rem; }
   .skill-list { gap: 0.45rem 0.55rem; }
   .skill-list li { font-size: 0.65rem; }
   .skill-list li:not(:last-child)::after { padding-left: 0.55rem; }

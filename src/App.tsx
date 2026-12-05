@@ -182,6 +182,50 @@ const skillGroups = [
   },
 ];
 
+function CredentialLogo({ provider }: { provider: "google" | "aws" | "udacity" | "hackathon" }) {
+  if (provider === "hackathon") {
+    return (
+      <span className="credential-logo credential-logo--hackathon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M8 4h8v5a4 4 0 0 1-8 0V4Zm0 2H5v2a4 4 0 0 0 4 4m7-6h3v2a4 4 0 0 1-4 4m-3 1v4m-4 3h8m-7-3h6" />
+        </svg>
+      </span>
+    );
+  }
+
+  if (provider === "google" || provider === "udacity") {
+    const logoPath = provider === "google" ? "/images/google-logo.png" : "/images/udacity-logo.png";
+    return (
+      <span className={`credential-logo credential-logo--${provider}`} aria-hidden="true">
+        <img src={logoPath} alt="" />
+      </span>
+    );
+  }
+
+  return (
+    <span className="credential-logo credential-logo--aws" aria-hidden="true">aws</span>
+  );
+}
+
+function SkillGroupIcon({ name }: { name: string }) {
+  switch (name) {
+    case "Languages":
+      return <svg className="skill-group-icon" aria-hidden="true" viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><path d="m23 17-13 15 13 15m18-30 13 15-13 15M37 12 27 52" /></svg>;
+    case "Frontend":
+      return <svg className="skill-group-icon" aria-hidden="true" viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><rect x="8" y="12" width="48" height="40" rx="4" /><path d="M8 22h48m-39-5h1m7 0h1m7 0h1" /></svg>;
+    case "Backend & cloud":
+      return <svg className="skill-group-icon" aria-hidden="true" viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><path d="M18 46h29a9 9 0 0 0 1-18 17 17 0 0 0-33-2 10 10 0 0 0 3 20Z" /></svg>;
+    case "Data & AI":
+      return <svg className="skill-group-icon" aria-hidden="true" viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><circle cx="32" cy="14" r="6" /><circle cx="14" cy="48" r="6" /><circle cx="50" cy="48" r="6" /><path d="m29 20-12 22m18-22 12 22M20 48h24" /></svg>;
+    case "Testing":
+      return <svg className="skill-group-icon" aria-hidden="true" viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><circle cx="32" cy="32" r="22" /><path d="m21 32 8 8 15-17" /></svg>;
+    case "UI/UX":
+      return <svg className="skill-group-icon" aria-hidden="true" viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><path d="m15 9 34 24-16 3-8 14-10-41Z" /><path d="m34 36 11 14" /></svg>;
+    default:
+      return <svg className="skill-group-icon" aria-hidden="true" viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><rect x="9" y="19" width="46" height="34" rx="4" /><path d="M23 19v-7h18v7m-32 12h46m-25 0v5h6v-5" /></svg>;
+  }
+}
+
 function ArrowIcon() {
   return (
     <svg aria-hidden="true" viewBox="0 0 20 20" fill="none">
@@ -380,11 +424,13 @@ function App() {
                 <ul className="achievement-list">
                   <li>
                     <span className="achievement-year">2026</span>
+                    <CredentialLogo provider="google" />
                     <div><h3>Google Cloud Gen AI Academy APAC</h3><p>Completed the 2026 academy, powered by Hack2skill</p></div>
                     <span className="achievement-mark" aria-hidden="true">✦</span>
                   </li>
                   <li>
                     <span className="achievement-year">2025</span>
+                    <CredentialLogo provider="hackathon" />
                     <div><h3>National Engineering Festival Hackathon</h3><p>First place in 2025; led a five-person team to build a working solution in Nay Pyi Taw</p></div>
                     <span className="achievement-mark" aria-hidden="true">✦</span>
                   </li>
@@ -393,26 +439,31 @@ function App() {
                 <ul className="achievement-list">
                   <li>
                     <span className="achievement-year">2026</span>
+                    <CredentialLogo provider="aws" />
                     <div><h3>AWS Cloud Practitioner Essentials</h3><p>Amazon Web Services · August</p></div>
                     <span className="achievement-mark" aria-hidden="true">✓</span>
                   </li>
                   <li>
                     <span className="achievement-year">2026</span>
+                    <CredentialLogo provider="google" />
                     <div><h3>Build and Deploy Agents in Production</h3><p>Google · August</p></div>
                     <span className="achievement-mark" aria-hidden="true">✓</span>
                   </li>
                   <li>
                     <span className="achievement-year">2026</span>
+                    <CredentialLogo provider="google" />
                     <div><h3>Deploy Your First Agent</h3><p>Google Developer Experts · August</p></div>
                     <span className="achievement-mark" aria-hidden="true">✓</span>
                   </li>
                   <li>
                     <span className="achievement-year">2026</span>
+                    <CredentialLogo provider="udacity" />
                     <div><h3>AWS AI Practitioner Challenge</h3><p>Udacity · May</p></div>
                     <span className="achievement-mark" aria-hidden="true">✓</span>
                   </li>
                   <li>
                     <span className="achievement-year">2026</span>
+                    <CredentialLogo provider="aws" />
                     <div><h3>AWS AI &amp; ML Scholars</h3><p>Challenge completion · March</p></div>
                     <span className="achievement-mark" aria-hidden="true">✓</span>
                   </li>
@@ -423,7 +474,10 @@ function App() {
                 <div className="skill-groups">
                   {skillGroups.map((group) => (
                     <div className="skill-group" key={group.label}>
-                      <h3>{group.label}</h3>
+                      <div className="skill-group-heading">
+                        <SkillGroupIcon name={group.label} />
+                        <h3>{group.label}</h3>
+                      </div>
                       <ul className="skill-list">
                         {group.skills.map((skill) => <li key={skill}>{skill}</li>)}
                       </ul>
