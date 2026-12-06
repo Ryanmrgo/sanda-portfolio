@@ -71,7 +71,7 @@ button, a { font: inherit; }
 .menu-toggle { display: none; }
 
 .hero { position: relative; min-height: 720px; display: block; padding-top: 30px; padding-bottom: 0; overflow: hidden; }
-.hero::after { content: "✳"; position: absolute; z-index: 3; top: 16%; right: 3%; color: var(--orange); font-size: 3rem; }
+.hero::after { content: "\2733\FE0E"; position: absolute; z-index: 3; top: 16%; right: 3%; color: var(--orange); font-size: 3rem; }
 .hero-copy { position: static; z-index: 1; }
 .eyebrow, .section-index, .visual-index, .visual-label, .achievement-year {
   font: 0.65rem var(--mono);
@@ -91,7 +91,7 @@ button, a { font: inherit; }
 .hero h1 em, .section-heading h2 em, .contact-main h2 em { font-family: var(--serif); font-weight: 700; letter-spacing: -0.085em; }
 .hero h1 .period { color: var(--orange); }
 .hero-bottom { position: absolute; z-index: 3; bottom: 3rem; left: 0; width: min(390px, 42%); margin: 0; padding: 0; display: flex; flex-direction: column; align-items: start; gap: 1.2rem; }
-.hero-intro { max-width: 320px; margin: 0; font-size: 0.87rem; line-height: 1.75; color: #55574f; }
+.hero-intro { max-width: 320px; margin: 0; font-size: 0.87rem; line-height: 1.75; color: #3d3f38; }
 .hero-intro strong { color: var(--ink); font-weight: 600; }
 .text-link { flex: 0 0 auto; padding-bottom: 3px; border-bottom: 1px solid #aaa99f; color: var(--ink); text-decoration: none; font-size: 0.72rem; white-space: nowrap; }
 .text-link span { margin-left: 0.5rem; color: var(--orange); font-size: 1rem; }
@@ -174,7 +174,6 @@ button, a { font: inherit; }
 .education-card h3 { margin: 0; font-size: 1.15rem; font-weight: 500; }
 .education-logo { display: block; flex: 0 0 68px; width: 68px; height: 68px; object-fit: contain; }
 .education-card > p:not(.education-date) { margin: 0.55rem 0 0; color: #f2c8bc; font-size: 0.77rem; line-height: 1.6; }
-.education-detail { display: inline-block; margin-top: 1rem; padding: 0.35rem 0.5rem; color: #f2c8bc; background: #f4f0e51a; font-size: 0.65rem; }
 .credentials { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 4rem; padding-top: 2rem; border-top: 1px solid #f4f0e555; }
 .credential-column > .section-index { margin-bottom: 1.2rem; }
 .achievement-list { margin: 0; padding: 0; list-style: none; border-top: 1px solid #f4f0e555; }
@@ -252,7 +251,7 @@ button, a { font: inherit; }
   .eyebrow { margin-bottom: 2rem; font-size: 0.56rem; }
   .hero h1 { top: 18%; width: 100%; font-size: clamp(3.3rem, 14vw, 5.2rem); }
   .hero-bottom { bottom: 1.3rem; width: 100%; margin: 0; padding: 0; gap: 0.9rem; }
-  .hero-intro { max-width: 390px; font-size: 0.82rem; }
+  .hero-intro { max-width: 390px; font-size: 0.88rem; }
   .hero-art { left: 50%; right: auto; bottom: 7.5rem; width: min(92vw, 440px); height: 48%; transform: translateX(-50%); }
   .intro-strip .strip-inner { min-height: 0; display: grid; justify-content: stretch; gap: 0.65rem; padding-top: 1.15rem; padding-bottom: 1.15rem; }
   .strip-inner p { font-size: 0.7rem; }

@@ -398,7 +398,6 @@ function App() {
                     />
                   </div>
                   <p>Computer Science · Myanmar Institute of Information Technology (MIIT)</p>
-                  <span className="education-detail">Student Coding Club</span>
                 </article>
                 <article className="education-card">
                   <div className="education-card-heading">
@@ -413,7 +412,6 @@ function App() {
                     />
                   </div>
                   <p>English Language and Literature · Mandalay University of Foreign Languages</p>
-                  <span className="education-detail">General</span>
                 </article>
               </div>
             </section>
