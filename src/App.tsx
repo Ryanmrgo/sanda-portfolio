@@ -293,8 +293,8 @@ function App() {
           <div className="hero-art">
             <img
               className="hero-portrait"
-              src="/images/sanda-laptop-pose.png"
-              alt="Sanda seated at a desk with a laptop"
+              src="/images/sanda-portrait.png"
+              alt="Portrait of Sanda Pyae Sone"
             />
             <span className="photo-caption">Sanda Pyae Sone <span>· Yangon, Myanmar</span></span>
           </div>
